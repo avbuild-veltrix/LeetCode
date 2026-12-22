@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/avbuild-veltrix/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/avbuild-veltrix/LeetCode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/avbuild-veltrix/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0493-reverse-pairs](https://github.com/avbuild-veltrix/LeetCode/tree/master/0493-reverse-pairs) |
 | [0724-find-pivot-index](https://github.com/avbuild-veltrix/LeetCode/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/avbuild-veltrix/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/avbuild-veltrix/LeetCode/tree/master/0867-transpose-matrix) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/avbuild-veltrix/LeetCode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/avbuild-veltrix/LeetCode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/avbuild-veltrix/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0493-reverse-pairs](https://github.com/avbuild-veltrix/LeetCode/tree/master/0493-reverse-pairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/avbuild-veltrix/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Bit Manipulation
 |  |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/avbuild-veltrix/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0493-reverse-pairs](https://github.com/avbuild-veltrix/LeetCode/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/avbuild-veltrix/LeetCode/tree/master/0912-sort-an-array) |
 ## Prefix Sum
 |  |
@@ -189,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Merge Sort
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/avbuild-veltrix/LeetCode/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/avbuild-veltrix/LeetCode/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
@@ -219,4 +223,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/avbuild-veltrix/LeetCode/tree/master/0022-generate-parentheses) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/avbuild-veltrix/LeetCode/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/avbuild-veltrix/LeetCode/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/avbuild-veltrix/LeetCode/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/avbuild-veltrix/LeetCode/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
